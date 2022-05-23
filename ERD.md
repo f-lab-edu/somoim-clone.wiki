@@ -1,2 +1,2 @@
 
-![220523_erd_address](https://user-images.githubusercontent.com/77576874/169832176-fc830079-690f-4e22-b41f-62d946c0c505.png){: width="50%" height="50%"}
+![220523_erd_address](https://user-images.githubusercontent.com/77576874/169834214-3215c87b-57f5-429c-a0c6-c387fcd0ab7a.jpg){: width="10%" height="10%"}
